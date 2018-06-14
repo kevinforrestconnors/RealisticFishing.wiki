@@ -2,7 +2,6 @@
 Skip Intro [https://www.nexusmods.com/stardewvalley/mods/533/](https://www.nexusmods.com/stardewvalley/mods/533/)
 > Skips the loading screen.
 
-
-# Warping With SMAPI Console
-
-To the docks: `debug warp beach 24 22 `
+# [SMAPI Console](https://stardewvalleywiki.com/Modding:Debug_commands#Items.2C_tools.2C_loot.2C_debris.2C_inventory)
+* `pole` - Gives you a fishing pole.
+* `debug warp beach 24 22 ` - Warps you to the docks.
