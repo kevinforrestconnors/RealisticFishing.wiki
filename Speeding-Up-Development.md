@@ -11,6 +11,7 @@
 # [SMAPI Console](https://stardewvalleywiki.com/Modding:Debug_commands#Items.2C_tools.2C_loot.2C_debris.2C_inventory)
 * `debug pole` - Gives you a fishing pole.
 * `debug warp beach 24 22` - Warps you to the docks.
+* `debug warp town 43 57` - Warps you in front of the general store.
 * `debug time <TIME>` - Sets the time to <TIME>.  Useful for skipping festivals / getting Pierre to show up in the store.
 
 # Error Reporting
