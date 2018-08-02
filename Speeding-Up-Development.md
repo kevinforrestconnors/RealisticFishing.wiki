@@ -13,6 +13,7 @@
 * `debug warp beach 24 22` - Warps you to the docks.
 * `debug warp town 43 57` - Warps you in front of the general store.
 * `debug time <TIME>` - Sets the time to <TIME>.  Useful for skipping festivals / getting Pierre to show up in the store.
+* `world_setseason <SEASON>` - <SEASON> can be one of: spring, summer, fall, winter.  Useful to change the season so that you can catch certain fish.
 
 # Error Reporting
 
